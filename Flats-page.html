@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="flat-style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="section-page1">
+        <div class="bg-container d-flex flex-column justify-content-end">
+            <div class="flat-home-card">
+                <h1 class="company-name">Sunrise Avenue</h1>
+                <p class="home-para">Move to what moves you.</p>
+                <button class="book-flat-button" onclick="display('section-page2')">Book Flat</button>
+            </div>
+        </div>
+    </div>
+    <div id="section-page2">
+        <div class="bg-container2">
+            <h1 class="company-name">Sunrise Avenue</h1>
+            <div class="flat-card d-flex flex-row" onclick="display('section-flat-3BHK')">
+                <img class="image" src="https://assets.ccbp.in/frontend/static-website/flats-list-card1-img.png" alt="" />
+                <div class="content-card">
+                    <h1 class="flat-heading">3BHK Flat</h1>
+                    <p class="flat-content">This is a fully furnished house with handmade furniture including a luxury ensuite facilities pack.
+                        Its built-up area is about 1600sq.ft. A spacious home for you to live in.</p>
+                </div>
+            </div>
+            <br />
+            <div class="flat-card d-flex flex-row" onclick="display('section-flat-2BHK')">
+                <img class="image" src="https://assets.ccbp.in/frontend/static-website/flats-list-card2-img.png" alt="" />
+                <div class="content-card">
+                    <h1 class="flat-heading">2BHK Flat</h1>
+                    <p class="flat-content">A minimalist house made for modern-day families.It is fully.
+                        It is fully furnished with trending furniture with trending furniture. Its built-up area is about 1200sq.ft</p>
+                </div>
+            </div>
+            <br />
+            <div class="flat-card d-flex flex-row" onclick="display('section-flat-4BHK')">
+                <img class="image" src="https://assets.ccbp.in/frontend/static-website/flats-list-card3-img.png" alt="" />
+                <div class="content-card">
+                    <h1 class="flat-heading">4BHK Flat</h1>
+                    <p class="flat-content">A contempoarary home with more color and vibrancy. It is fully furnished with elegant furniture. Its built-up area is about 3600sq.ft</p>
+                </div>
+            </div>
+            <br />
+            <div>
+                <button class="back-button" onclick="display('section-page1')">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="section-flat-3BHK">
+        <div class="bg-container3">
+            <img class="image-flat1" src="https://assets.ccbp.in/frontend/static-website/flats-list-d1-img.png" alt="" />
+            <p class="flat1-price">Rs 3000/-</p>
+            <div class="d-flex flex-row">
+                <img class="image-location" src="https://assets.ccbp.in/frontend/static-website/flats-list-location-icon-img.png" alt="" />
+                <p class="location">D/N 5-2, Food Street, Indore</p>
+            </div>
+            <h1 class="Description-heading">Description</h1>
+            <p class="description">This is a fully furnished house with handmade furniture including a luxury en-suite facilities pack.
+                Its built-up area is about 1600sq.ft. A spacious home for you to live in.</p>
+            <div class="button-card d-flex flex-row">
+                <button class="confirm-button">Confirm</button>
+                <button class="back2-button" onclick="display('section-page2')">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="section-flat-2BHK">
+        <div class="bg-container3">
+            <img class="image-flat1" src="https://assets.ccbp.in/frontend/static-website/flats-list-card2-img.png" alt="" />
+            <p class="flat1-price">Rs 3000/-</p>
+            <div class="d-flex flex-row">
+                <img class="image-location" src="https://assets.ccbp.in/frontend/static-website/flats-list-location-icon-img.png" alt="" />
+                <p class="location">D/N 6-2, Food Street, Indore</p>
+            </div>
+            <h1 class="Description-heading">Description</h1>
+            <p class="description">A minimalist house made for modern-day families.It is fully.
+                It is fully furnished with trending furniture with trending furniture. Its built-up area is about 1200sq.ft</p>
+            <div class="button-card d-flex flex-row">
+                <button class="confirm-button">Confirm</button>
+                <button class="back2-button" onclick="display('section-page2')">Back</button>
+            </div>
+        </div>
+    </div>
+    <div id="section-flat-4BHK">
+        <div class="bg-container3">
+            <img class="image-flat1" src="https://assets.ccbp.in/frontend/static-website/flats-list-d3-img.png" alt="" />
+            <p class="flat1-price">Rs 3000/-</p>
+            <div class="d-flex flex-row">
+                <img class="image-location" src="https://assets.ccbp.in/frontend/static-website/flats-list-location-icon-img.png" alt="" />
+                <p class="location">D/N 5-2, Food Street, Indore</p>
+            </div>
+            <h1 class="Description-heading">Description</h1>
+            <p class="description">A contempoarary home with more color and vibrancy. It is fully furnished with elegant furniture. Its built-up area is about 3600sq.ft</p>
+            <div class="button-card d-flex flex-row">
+                <button class="confirm-button">Confirm</button>
+                <button class="back2-button" onclick="display('section-page2')">Back</button>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript" src="https://new-assets.ccbp.in/frontend/content/static-ccbp-ui-kit/static-ccbp-ui-kit.js"></script>
+</body>
+
+</html>

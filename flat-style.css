@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Bree Serif:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+.bg-container {
+    background-image: url('https://assets.ccbp.in/frontend/static-website/flats-list-bg.png');
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+}
+
+.flat-home-card {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.company-name {
+    color: #f19116;
+    font-size: 25px;
+    font-family: Bree Serif;
+}
+
+.home-para {
+    font-family: Bree Serif;
+    color: #7b8794;
+}
+
+.book-flat-button {
+    color: #ffffff;
+    background-color: #f19116;
+    border-radius: 5px;
+    border-width: 0px;
+    width: 100px;
+    height: 30px;
+}
+
+.bg-container2 {
+    background-color: #222222;
+    height: 180vh;
+    width: 100vw;
+    padding: 20px;
+}
+
+.image {
+    height: 240px;
+    width: 140px;
+}
+
+.flat-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.content-card {
+    margin-left: 10px;
+}
+
+.flat-heading {
+    color: #0f0e46;
+}
+
+.flat-content {
+    color: #7b8794;
+}
+
+.back-button {
+    color: #ffffff;
+    background-color: #f19116;
+    border-radius: 5px;
+    border-width: 0px;
+    width: 100px;
+    height: 30px;
+}
+
+.bg-container3 {
+    background-color: #222222;
+    height: 120vh;
+    width: 100vw;
+    padding: 20px;
+}
+
+.image-flat1 {
+    height: 200px;
+    width: 350px;
+}
+
+.flat1-price {
+    font-size: 25px;
+    color: #f19116;
+    padding: 5px;
+    font-weight: 600;
+}
+
+.image-location {
+    height: 40px;
+    width: 40px;
+}
+
+.location {
+    color: #ffffff;
+    margin-left: 10px;
+}
+
+.Description-heading {
+    color: #f19116;
+    font-size: 30px;
+    padding: 5px;
+    margin-left: 5px;
+}
+
+.description {
+    color: #ffffff;
+    margin-left: 15px;
+}
+
+.button-card {
+    margin-top: 50px;
+}
+
+.confirm-button {
+    color: #ffffff;
+    background-color: #f19116;
+    border-radius: 5px;
+    border-width: 0px;
+    width: 100px;
+    height: 30px;
+    margin-left: 50px;
+}
+
+.back2-button {
+    color: #ffffff;
+    background-color: #f19116;
+    border-radius: 5px;
+    border-width: 0px;
+    width: 100px;
+    height: 30px;
+    margin-left: 20px;
+}
